@@ -9,5 +9,11 @@ AnyChat adds a public chatroom to any website.
 1. Download the ```.zip```'s latest version
 2. Visit ```chrome://extensions/```,
 3. Enable dev mode
-4. Extract the .zip
+4. Extract the ```.zip```
 5. Click ```Load unpacked``` then select the folder.
+
+Donations (MONERO/XMR): 88DUKhjd51UEvQpVhhPUgDQViPsaXV7ag934ksE6BmWbFMCLtAtv4qyDoB7Wb2b1n7Z8CSbhGjrRKGacBJsU9Sf1Fuw2emW
+
+Donations help support the developer with future updates & projects.
+
+Developers website: https://kittyrex.is-my.app
