@@ -3,10 +3,9 @@ AnyChat adds a public chatroom to any website.
 
 # HOW TO INSTALL
 
-## This version is for **google chrome** but i think it also works for **firefox**, and since it works for google chrome i think it might work with microsoft edge.
-
+## Make sure to get the release for the browser you use
 ## Chrome
-1. Download the ```.zip```'s latest version
+1. Download the chrome ```.zip```'s latest version
 2. Visit ```chrome://extensions/```,
 3. Enable dev mode
 4. Extract the ```.zip```
