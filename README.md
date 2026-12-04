@@ -12,7 +12,7 @@ AnyChat adds a public chatroom to any website.
 4. Extract the ```.zip```
 5. Click ```Load unpacked``` then select the folder.
 
-Donations (MONERO/XMR): 88DUKhjd51UEvQpVhhPUgDQViPsaXV7ag934ksE6BmWbFMCLtAtv4qyDoB7Wb2b1n7Z8CSbhGjrRKGacBJsU9Sf1Fuw2emW
+Donations (MONERO/XMR): ```88DUKhjd51UEvQpVhhPUgDQViPsaXV7ag934ksE6BmWbFMCLtAtv4qyDoB7Wb2b1n7Z8CSbhGjrRKGacBJsU9Sf1Fuw2emW```
 
 Donations help support the developer with future updates & projects.
 
